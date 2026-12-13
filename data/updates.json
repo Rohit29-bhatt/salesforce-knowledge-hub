@@ -1,0 +1,40 @@
+{
+  "lastRun": null,
+  "lastSuccess": null,
+  "sources": {},
+  "events": [
+    {
+      "id": "editorial-data360",
+      "title": "Data Cloud renamed Data 360",
+      "platform": "Data 360",
+      "kind": "Editorial reference · official release notes",
+      "detected": "2026-12-13",
+      "url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_c360_truth.htm&language=en_US&type=5"
+    },
+    {
+      "id": "editorial-engagement",
+      "title": "Winter ’27 Marketing Cloud Engagement release notes",
+      "platform": "Engagement",
+      "kind": "Editorial reference · official release notes",
+      "detected": "2026-12-13",
+      "url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_marketing_engagement.htm&language=en_US"
+    },
+    {
+      "id": "editorial-next",
+      "title": "Marketing Cloud Next Winter ’27 release notes",
+      "platform": "Marketing Cloud Next",
+      "kind": "Editorial reference · official release notes",
+      "detected": "2026-12-13",
+      "url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_marketing.htm&language=en_US&type=5"
+    },
+    {
+      "id": "editorial-agent",
+      "title": "Agentforce platform features by month",
+      "platform": "Agentforce",
+      "kind": "Editorial reference · dated release page",
+      "detected": "2026-12-13",
+      "url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_einstein_platform.htm&language=en_US&release=260&type=5"
+    }
+  ],
+  "pending": []
+}
