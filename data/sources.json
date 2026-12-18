@@ -1,0 +1,4184 @@
+[
+  {
+    "id": "de",
+    "platform": "Reference",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/marketing-cloud-contact-management/learn-about-data-extensions",
+    "mode": "documentation"
+  },
+  {
+    "id": "held",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=000384663&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "notsent",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=000392619&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "bounce",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=000392212&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "entry",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=mc_jb_entry_events_data_extensions.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "api",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/apis-overview.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "rest",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/references/mc_rest_summary",
+    "mode": "documentation"
+  },
+  {
+    "id": "package",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/get-started-index.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "journey",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/get-started-jb",
+    "mode": "documentation"
+  },
+  {
+    "id": "amp",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-references/mc-ampscript-references.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "ampsyntax",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/guide/mc-ampscript-get-started.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "ssjs",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_serverSideJavaScript.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "agent",
+    "platform": "Reference",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/introduction-to-agent-builder/get-to-know-agent-builder",
+    "mode": "documentation"
+  },
+  {
+    "id": "agenttest",
+    "platform": "Reference",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/agentforce-specialist-certification-maintenance-summer-25/get-up-to-date-on-agentforce-concepts",
+    "mode": "documentation"
+  },
+  {
+    "id": "next",
+    "platform": "Reference",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/marketing-cloud-setup-quick-look/know-marketing-cloud",
+    "mode": "documentation"
+  },
+  {
+    "id": "campaign",
+    "platform": "Reference",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/campaign-optimization-with-flows-in-marketing-cloud-next/set-up-a-marketing-cloud-next-campaign",
+    "mode": "documentation"
+  },
+  {
+    "id": "segment",
+    "platform": "Reference",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/segment-creation-and-activation-in-marketing-cloud-next/apply-segments-in-campaigns-to-build-audiences-efficiently",
+    "mode": "documentation"
+  },
+  {
+    "id": "mapping",
+    "platform": "Reference",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/data-cloud-connect-and-unify/map-and-unify-data",
+    "mode": "documentation"
+  },
+  {
+    "id": "identity",
+    "platform": "Reference",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/data-and-identity-in-salesforce-cdp",
+    "mode": "documentation"
+  },
+  {
+    "id": "admin",
+    "platform": "Reference",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/customer-360-audiences-for-admins/set-up-customer-360-audiences",
+    "mode": "documentation"
+  },
+  {
+    "id": "eng-release",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_marketing_engagement.htm&language=en_US",
+    "mode": "release"
+  },
+  {
+    "id": "next-release",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_marketing.htm&language=en_US&type=5",
+    "mode": "release"
+  },
+  {
+    "id": "data-release",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_c360_truth.htm&language=en_US&type=5",
+    "mode": "release"
+  },
+  {
+    "id": "all-release",
+    "platform": "Cross-platform",
+    "url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_change_log.htm&language=en_US&type=5",
+    "mode": "release"
+  },
+  {
+    "id": "agent-release",
+    "platform": "Agentforce",
+    "url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_einstein_platform.htm&language=en_US&release=260&type=5",
+    "mode": "release"
+  },
+  {
+    "id": "views",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_as_data_views.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "sql",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=mc_as_using_the_query_activity.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "sqlbuild",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_as_use_the_sql_query_activity.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "activities",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=mc_as_using_automation_studio_activities.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "journeybasics",
+    "platform": "Reference",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/journey-builder-basics/get-started-with-journey-builder",
+    "mode": "documentation"
+  },
+  {
+    "id": "report",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=000388879&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "developer-blog-feed",
+    "platform": "Cross-platform",
+    "url": "https://developer.salesforce.com/blogs/feed",
+    "mode": "rss"
+  },
+  {
+    "id": "salesforce-news-feed",
+    "platform": "Cross-platform",
+    "url": "https://www.salesforce.com/news/feed/",
+    "mode": "rss"
+  },
+  {
+    "id": "data360-ingestion-api-schema",
+    "platform": "Data 360",
+    "url": "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-ingestion-api-schema-req.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "data360-bulk-ingest",
+    "platform": "Data 360",
+    "url": "https://developer.salesforce.com/docs/data/data-cloud-int/references/data-cloud-ingestionapi-ref/c360-a-api-bulk-ingestion.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "data360-streaming-ingest",
+    "platform": "Data 360",
+    "url": "https://developer.salesforce.com/docs/data/data-cloud-int/references/data-cloud-ingestionapi-ref/c360-a-api-streaming-ingestion.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "data360-query-v3",
+    "platform": "Data 360",
+    "url": "https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/data-cloud-query-api-reference/query-api-v3-get-query.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "next-campaign-send",
+    "platform": "Marketing Cloud Next",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/marketing-cloud-next-email-sending-essentials/send-an-email-campaign",
+    "mode": "documentation"
+  },
+  {
+    "id": "next-path-experiment",
+    "platform": "Marketing Cloud Next",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/campaign-optimization-with-flows-in-marketing-cloud-next/improve-performance-with-path-experiments",
+    "mode": "documentation"
+  },
+  {
+    "id": "agentforce-flow-actions",
+    "platform": "Agentforce",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/agent-customization-with-flows/add-a-flow-as-an-agent-action",
+    "mode": "documentation"
+  },
+  {
+    "id": "agentforce-apex-actions",
+    "platform": "Agentforce",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/agent-customization-with-apex/create-an-apex-agent-action",
+    "mode": "documentation"
+  },
+  {
+    "id": "agentforce-advanced-rag",
+    "platform": "Agentforce",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/advanced-rag-with-data-360-and-agentforce/create-a-search-index-retriever-and-prompt-template",
+    "mode": "documentation"
+  },
+  {
+    "id": "personalization-sitemap",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/personalization/guide/sitemap-implementation.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "personalization-events",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/personalization/guide/event-api.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "intelligence-mapping",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.dato_data_mapping.htm&language=en_US",
+    "mode": "documentation"
+  },
+  {
+    "id": "intelligence-pivot",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_dat_create_a_pivot_table_report.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "whatsapp-channel",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_jb_whatsapp_chat_messaging.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "custom-activity-framework",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/creating-activities.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "package-manager",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_overview_marketing_cloud_package_manager.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "ampscript-function-catalog",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-references/mc-ampscript-references-index.html",
+    "mode": "catalog"
+  },
+  {
+    "id": "engagement-audit-trail",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_overview_audit_trail.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "engagement-security-settings",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_overview_security_settings.htm&language=en_US",
+    "mode": "documentation"
+  },
+  {
+    "id": "engagement-key-management",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_overview_create_a_key.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "mcc-install",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/marketing-cloud-connect/install-mc-connect",
+    "platform": "Integrations",
+    "mode": "documentation"
+  },
+  {
+    "id": "mcc-handshake",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/marketing-cloud-connect/finish-mc-connect-configuration",
+    "platform": "Integrations",
+    "mode": "documentation"
+  },
+  {
+    "id": "mcc-sync-objects",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_cab_creating_and_interacting_with_synchronized_data_sources.htm&language=en_US&type=5",
+    "platform": "Integrations",
+    "mode": "documentation"
+  },
+  {
+    "id": "mcc-multi-org",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_co_multi_org_account_configuration.htm&language=en_US&type=5",
+    "platform": "Integrations",
+    "mode": "documentation"
+  },
+  {
+    "id": "mcc-tracking-results",
+    "url": "https://help.salesforce.com/s/articleView?id=004575635&language=en_US&type=1",
+    "platform": "Integrations",
+    "mode": "documentation"
+  },
+  {
+    "id": "mcc-consent-sync",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_co_unsubscribes.htm&language=en_US&type=5",
+    "platform": "Integrations",
+    "mode": "documentation"
+  },
+  {
+    "id": "mcc-data-event",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_jb_configure_salesforce_data_event.htm&language=en_US&type=5",
+    "platform": "Integrations",
+    "mode": "documentation"
+  },
+  {
+    "id": "sap-products",
+    "url": "https://help.salesforce.com/s/articleView?id=000380272&language=en_US&type=1",
+    "platform": "Engagement",
+    "mode": "documentation"
+  },
+  {
+    "id": "dmarc-align",
+    "url": "https://help.salesforce.com/s/articleView?id=Requirements-for-a-DMARC-policy-to-pass-for-sends-through-the-Marketing-Cloud&language=en_US&type=1",
+    "platform": "Engagement",
+    "mode": "documentation"
+  },
+  {
+    "id": "bounce-confirmation",
+    "url": "https://help.salesforce.com/s/articleView?id=005036407&language=en_US&type=1",
+    "platform": "Engagement",
+    "mode": "documentation"
+  },
+  {
+    "id": "bounce-reason-truncation",
+    "url": "https://help.salesforce.com/s/articleView?id=005467725&language=en_US&type=1",
+    "platform": "Engagement",
+    "mode": "documentation"
+  },
+  {
+    "id": "unique-click-behavior",
+    "url": "https://help.salesforce.com/s/articleView?id=005101368&language=en_US&type=1",
+    "platform": "Engagement",
+    "mode": "documentation"
+  },
+  {
+    "id": "de-field-types",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_es_data_extension_data_types.htm&language=en_US&type=5",
+    "platform": "Engagement",
+    "mode": "documentation"
+  },
+  {
+    "id": "next-flow-types-comparison",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mktg_flow_types_compare.htm&language=en_US&type=5",
+    "platform": "Marketing Cloud Next",
+    "mode": "documentation"
+  },
+  {
+    "id": "ampscript-http-retry",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-http/mc-ampscript-reference-http-post-with-retry.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "ampscript-mobile-message-guide",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/guide/mc-ampscript-guide-language-basics-mobile-functions.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "ampscript-classic-content-area",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-area.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v17-roles-and-permissions-1",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_jb_required_permissions.htm&language=en_US&release=242.4.0&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v17-roles-and-permissions-2",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_overview_roles.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v17-roles-and-permissions-3",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_overview_marketing_cloud_roles.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v17-roles-and-permissions-4",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_overview_roles_assign_a_role_users_screen.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v17-roles-and-permissions-5",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_overview_create_custom_role.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v17-roles-and-permissions-6",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_overview_assign_a_role_to_a_business_unit.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v17-roles-and-permissions-7",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_es_add_user_admin_account.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v17-engagement-user-create-and-bu-0",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=mc_overview_users.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v17-engagement-user-create-and-bu-1",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_overview_add_a_user.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v17-engagement-user-create-and-bu-2",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_overview_manage_bu_users.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v17-engagement-user-create-and-bu-4",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_overview_permissions_setup.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v17-engagement-user-create-and-bu-5",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_overview_disable_a_user.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v17-engagement-user-create-and-bu-6",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_overview_reset_a_user_password.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v17-engagement-custom-role-configuration-5",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_ceb_content_builder_permissions.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v17-engagement-custom-role-configuration-6",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_overview_permissions_jb.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v17-engagement-permission-action-matrix-3",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_overview_permissions_es.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v17-ssjs-first-script-1",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformFunctions.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-0",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformDataExtensionLookup.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-1",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformDataExtensionLookupRows.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-2",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformDataExtensionLookupOrderedRows.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-3",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformDataExtensionInsertData.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-4",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformDataExtensionUpdateData.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-5",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformDataExtensionUpsertData.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-6",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformDataExtensionDeleteData.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-7",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformDataExtensionInsertDE.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-8",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformDataExtensionUpdateDE.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-9",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformDataExtensionUpsertDE.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-10",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformDataExtensionDeleteDE.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-11",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_dataExtensionFunctions.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-12",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_dataExtensionRowsRetrieve.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-13",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_dataExtensionRowsAdd.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-14",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_dataExtensionRowsUpdate.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-15",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_dataExtensionRowsRemove.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-16",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_dataExtensionFieldsRetrieve.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-17",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_dataExtensionFieldsAdd.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-18",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_dataExtensionAdd.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-19",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformHTTPPropertyGetFormField.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-20",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformHTTPPropertyGetQueryStringParameter.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-21",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformHTTPPropertyGetPostData.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-22",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformHTTPPropertyGetRequestHeader.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-23",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformUtilityParseJSON.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-24",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformUtilityStringify.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-25",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_utilitiesVariableGetValue.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-26",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_utilitiesVariableSetValue.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-27",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_httpGet.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-28",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_httpPost.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-29",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformContentSyndicationHTTPGet.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-30",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformContentSyndicationHTTPPost.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-31",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformContentSyndicationScriptUtilHttpGet.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-32",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformContentSyndicationScriptUtilHttpRequest.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-33",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformContentSyndicationScriptUtilHttpResponse.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-34",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_WSProxy_basic_retrieve.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-35",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_WSProxy_advanced_retrieve.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-36",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_WSProxy_create.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-38",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_WSProxy_update.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-40",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_WSProxy_delete.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-42",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_WSProxy_perform.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-ssjs-44",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_WSProxy_impersonate.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-soap-detail-0",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/retrieve.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-soap-detail-2",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/simplefilterpart.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v18-soap-detail-3",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/retrieving_data_from_a_data_extension.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-41",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_subscriberFunctions.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-42",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_subscriberRetrieve.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-43",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_subscriberAdd.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-44",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_subscriberUpdate.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-45",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_subscriberUnsubscribe.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-46",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_listFunctions.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-47",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_listSubscribersRetrieve.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-48",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_listSubscribersAdd.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-49",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_listSubscribersUpdate.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-50",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_listSubscribersUnsubscribe.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-51",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_triggeredSendStart.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-52",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_triggeredSendRetrieve.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-53",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_triggeredSendSend.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-54",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_triggeredSendPause.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-55",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_triggeredSendPublish.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-56",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformUtilityGUID.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-57",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformUtilityBase64Encode.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-58",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformUtilityBase64Decode.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-59",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformDateTimeNow.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-60",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformDateTimeSystemDateToLocalDate.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-61",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformDateTimeLocalDateToSystemDate.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-62",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformHTTPUrlEncode.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-63",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_as_data_view_subscribers.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-66",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=002957956&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-67",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=005132383&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-68",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-uppercase.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-69",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-lowercase.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-70",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-propercase.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-71",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-replace.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-72",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-math/mc-ampscript-reference-math-multiply.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-73",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-math/mc-ampscript-reference-math-divide.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-74",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-row-count.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-75",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-field.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-76",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sites/mc-ampscript-reference-sites-request-parameter.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-77",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-base64-encode.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-78",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-base64-decode.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-79",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-v.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-80",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.c360_a_data_action_target_in_customer_data_platform.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-81",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=c360_a_data_actions_CDP.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-82",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.c360_a_create_a_data_action_in_customer_data_platform.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-83",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.c360_a_data_actions.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-84",
+    "platform": "Reference",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/agentforce-deployment-quick-look/deploy-an-ai-agent-with-agentforce",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-86",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/data-cloud-query-api-reference/query-api-v3-get-chunk.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-87",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/data-cloud-query-api-reference/query-api-migration.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-88",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/data-cloud-query-api-reference/query-api-v3-get-rows.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-90",
+    "platform": "Reference",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_jb_salesforce_campaign_event.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-91",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/managing_subscribers_on_lists.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-92",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_dateTimeSystemDateToLocalDate.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-93",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_dateTimeLocalDateToSystemDate.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v19-source-94",
+    "platform": "Reference",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/automation.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-182",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/authenticate-soap-api.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-183",
+    "platform": "Agentforce",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/agentforce-deployment-quick-look/set-up-the-messaging-connection",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-184",
+    "platform": "Marketing Cloud Next",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/data-360-for-marketing-cloud-next-first/configure-segments-and-data-graphs",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-185",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mktg_consent_comm_sub_create.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-186",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mktg_consent_preference_pages_parent.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-187",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=005386642&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-188",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mktg_data_scoring_setup.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-189",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mktg_data_scoring_use_scoring.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-190",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mktg_data_scoring_considerations.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-191",
+    "platform": "Data 360",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/data-clouddriven-interactions-in-marketing-cloud/integrate-data-cloud-and-marketing-cloud",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-192",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_activation.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-193",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_activation_publish_types.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-194",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=002621125&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-195",
+    "platform": "Data 360",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/data-cloud-connect-and-unify/connect-and-transform-data",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-196",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_data_spaces_access_with_perm_sets.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-197",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_data_deletion_request.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-198",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_create_rbac_access_control_policy.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-199",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-attribute-value.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-200",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-empty.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-201",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-is-null.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-202",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-concat.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-203",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-trim.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-204",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-substring.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-205",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-lookup.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-206",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-lookup-rows.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-207",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-row.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-208",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/references/mc_rest_interaction/postEvent.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-209",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/rate-limiting-best-practices",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-210",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/rate-limiting-errors.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-211",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/rate-limiting-errors-codes",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-212",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mktg_data_scoring_parent.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-213",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mktg_data_scoring_default_ref.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-214",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mktg_consent_considerations.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-215",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=005459386&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-216",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mktg_admin_setup_sms.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-217",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mcu_content_sms_keywords_optout.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-218",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mktg_content_unified_sms.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-219",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.um_consent_sms.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-220",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_segmentation_interface.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-221",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=c360_a_publish_segment.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-222",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_considerations_for_related_attributes.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-223",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_activation_for_a_segment.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-224",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.c360_a_data_spaces_associate_perm_sets.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-225",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_data_spaces_feature_access.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-226",
+    "platform": "Agentforce",
+    "url": "https://help.salesforce.com/s/articleView?id=ai.agent_manage_aea_access.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-227",
+    "platform": "Agentforce",
+    "url": "https://help.salesforce.com/s/articleView?id=ai.agent_user.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-228",
+    "platform": "Agentforce",
+    "url": "https://help.salesforce.com/s/articleView?id=ai.agent_actions_common_perms.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-229",
+    "platform": "Agentforce",
+    "url": "https://help.salesforce.com/s/articleView?id=ai.agent_employee_agent_setup.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-230",
+    "platform": "Agentforce",
+    "url": "https://developer.salesforce.com/docs/ai/agentforce/guide/agent-api-get-started.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-231",
+    "platform": "Agentforce",
+    "url": "https://developer.salesforce.com/docs/ai/agentforce/guide/agent-api-lifecycle.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-232",
+    "platform": "Agentforce",
+    "url": "https://developer.salesforce.com/docs/ai/agentforce/guide/agent-api-examples.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-233",
+    "platform": "Agentforce",
+    "url": "https://developer.salesforce.com/docs/ai/agentforce/references/agent-api",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-234",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/access-token-s2s.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-235",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/access-token-app",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-236",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/integration-app-auth-code.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-237",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/integration-s2s-client-credentials.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-238",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/data-access-permissions.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-239",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/transactional-messaging-api",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-240",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/transactional-messaging-architecture.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v20-doc-241",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/references/mc_rest_rest_permission_scopes/rest-permissions-and-scopes.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-242",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mktg_content_personalization.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-243",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mktg_data_graph_setup.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-244",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mktg_content_personalization_merge_fields.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-245",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mktg_dynamic_content_block.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-246",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.c360_a_byol_data_federation.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-247",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_byol_data_federation_supportability.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-248",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_billing_considerations_for_data_federation.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-249",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-length.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-250",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-index-of.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-251",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-date-time/mc-ampscript-reference-date-time-date-add.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-252",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-date-time/mc-ampscript-reference-date-time-date-diff.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-253",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sites/mc-ampscript-reference-sites-cloud-pages-url.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-254",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-raise-error.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-255",
+    "platform": "Agentforce",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/agentforce-agent-planning/prototype-the-agent",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-256",
+    "platform": "Agentforce",
+    "url": "https://developer.salesforce.com/docs/ai/agentforce/guide/agent-script.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-257",
+    "platform": "Agentforce",
+    "url": "https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-ref-variables.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-258",
+    "platform": "Agentforce",
+    "url": "https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-ref-actions.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-259",
+    "platform": "Agentforce",
+    "url": "https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-ref-tools.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-260",
+    "platform": "Agentforce",
+    "url": "https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-patterns-action-chaining.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-261",
+    "platform": "Integrations",
+    "url": "https://trailhead.salesforce.com/en/content/learn/modules/mulesoft-basics/app-network",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-262",
+    "platform": "Integrations",
+    "url": "https://docs.mulesoft.com/salesforce-connector/latest/salesforce-connector-processing-events",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-263",
+    "platform": "Integrations",
+    "url": "https://docs.mulesoft.com/salesforce-connector/latest/salesforce-connector-reference",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-264",
+    "platform": "Integrations",
+    "url": "https://developer.salesforce.com/docs/platform/pub-sub-api/guide/event-message-durability.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-265",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mktg_content_personalization_create_variations.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-266",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=platform.flow_concepts_trigger_on_demand.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-267",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=platform.flow_ref_elements_send_to_a_flow.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-268",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mktg_campaigns_send_message.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-269",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_automate_flow_marketing_cloud_on_demand_flow.htm&language=en_US&release=258&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-270",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_identity_resolution_match_rules_individuals.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-271",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.c360_a_match_rules_criteria_fuzzy_normalized.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-272",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=c360_a_match_rules.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-273",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_omni_reconciliation.htm&language=en_US",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-274",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=005239556&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-275",
+    "platform": "Agentforce",
+    "url": "https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-ref-instructions.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-276",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_WSProxy_describe.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-277",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_WSProxy_update",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-278",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_WSProxy_delete",
+    "mode": "documentation"
+  },
+  {
+    "id": "v21-doc-279",
+    "platform": "Integrations",
+    "url": "https://developer.salesforce.com/docs/platform/pub-sub-api/guide/expanded-event-bus.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-280",
+    "platform": "Agentforce",
+    "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_ai_retriever.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-281",
+    "platform": "Agentforce",
+    "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_ai_retriever_ensemble_create.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-282",
+    "platform": "Agentforce",
+    "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_ai_retriever_version.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-283",
+    "platform": "Agentforce",
+    "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_process_content_search_index.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-284",
+    "platform": "Agentforce",
+    "url": "https://help.salesforce.com/s/articleView?id=ai.prompt_builder_about.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-285",
+    "platform": "Agentforce",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.prompt_builder_create_field_gen_prompt_template.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-286",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=c360_a_create_a_calculated_insights_sql_function.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-287",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=005467087&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-288",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_streaming_insight_data_action_limits.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-289",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-formatNumber.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-290",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-math",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-291",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-math/mc-ampscript-reference-math-mod.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-292",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-date-time/mc-ampscript-reference-date-time-now.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-293",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-date-time/mc-ampscript-reference-date-time-format-date.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-294",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-build-rowset-from-string.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-295",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-http/mc-ampscript-reference-http-redirect-to.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-296",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-guid.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-297",
+    "platform": "Integrations",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/marketing-cloud-next-for-marketing-cloud-account-engagement-basics/set-up-key-capabilities",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-298",
+    "platform": "Integrations",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/consent-management-fundamentals-for-marketing-cloud-next/get-started-with-consent-management",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-299",
+    "platform": "Integrations",
+    "url": "https://help.salesforce.com/s/articleView?id=001496483&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-300",
+    "platform": "Integrations",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.pardot_prospects.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-301",
+    "platform": "Integrations",
+    "url": "https://help.salesforce.com/s/articleView?id=001790613&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-302",
+    "platform": "Integrations",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.pardot_leadqual_parent.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-303",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/personalization/guide/personalization-sitemap.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-304",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_pers_channel_campaign.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-305",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/personalization/guide/personalization-template-system.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-306",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/personalization/guide/template-client-javascript.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-307",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_pers_server_side_campaign_about.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-308",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.dato_data_mapping_type.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-309",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.dato_data_mapping_fields.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-310",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.dato_harmonize_center.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-311",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.dato_harmonize_classify_create.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-312",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.dato_measurements.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-313",
+    "platform": "Personalization",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_pers_segment_create.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-314",
+    "platform": "Personalization",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_pers_segment_category_rule.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-315",
+    "platform": "Personalization",
+    "url": "https://help.salesforce.com/s/articleView?id=mc_pers_segment_create_segment.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-316",
+    "platform": "Intelligence",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mcidp_measure_system.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-317",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=000383440&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-318",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=000383140&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-319",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.pardot_leadqual_scoring_customize.htm&language=en_US&release=242.16.0&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-320",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.pardot_automation_choosing_the_right_tool.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-321",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=000384003&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-322",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.pardot_how_does_time_work_in_engagement_studio.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-323",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_queryDefinitionFunctions.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-324",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_queryDefinitionRetrieve.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-325",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_queryDefinitionPerform.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-326",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_queryDefinitionAdd",
+    "mode": "documentation"
+  },
+  {
+    "id": "v22-doc-327",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/querydefinition",
+    "mode": "documentation"
+  },
+  {
+    "id": "account-engagement-release",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_pardot.htm&language=en_US&type=5",
+    "mode": "release"
+  },
+  {
+    "id": "personalization-monthly-release",
+    "platform": "Personalization",
+    "url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_salesforce_personalization_features_released_by_month.htm&language=en_US&type=5",
+    "mode": "monthly"
+  },
+  {
+    "id": "intelligence-monthly-release",
+    "platform": "Intelligence",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.dato_getstarted_monthly_release.htm&language=en_US&type=5",
+    "mode": "monthly"
+  },
+  {
+    "id": "v23-doc-331",
+    "platform": "Marketing Cloud Next",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/consent-management-fundamentals-for-marketing-cloud-next/discover-channel-specific-consent",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-332",
+    "platform": "Marketing Cloud Next",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/consent-management-fundamentals-for-marketing-cloud-next/explore-consent-tools-and-concepts",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-333",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=005314093&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-334",
+    "platform": "Marketing Cloud Next",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-growth/guide/mc-direct-send-email.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-335",
+    "platform": "Agentforce",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/agentforce-agent-testing",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-336",
+    "platform": "Agentforce",
+    "url": "https://developer.salesforce.com/docs/ai/agentforce/guide/testing-api-agentforce-get-started.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-337",
+    "platform": "Agentforce",
+    "url": "https://developer.salesforce.com/docs/ai/agentforce/guide/testing-api-conversational.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-338",
+    "platform": "Agentforce",
+    "url": "https://developer.salesforce.com/docs/ai/agentforce/guide/testing-api-considerations.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-339",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/personalization/guide/interaction-definitions.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-340",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/personalization/guide/sitemap-event-validation.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-341",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/personalization/guide/event-api-requests.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-342",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/personalization/guide/event-options-salesforceinteractions.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-343",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/personalization/guide/user-identity-mapping.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-344",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_dat_create_a_pivot_table.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-345",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.dato_anlyz_reports.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-346",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.dato_getstarted_wspace.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-347",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-date-time/mc-ampscript-reference-date-time-date-part.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-348",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-date-time/mc-ampscript-reference-date-time.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-349",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-date-time/mc-ampscript-reference-date-time-date-parse.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-350",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-date-time/mc-ampscript-reference-date-time-system-date-to-local-date.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-351",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-date-time/mc-ampscript-reference-date-time-local-date-to-system-date.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-352",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-date-time/mc-ampscript-reference-date-time-get-send-time.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-353",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_dataExtensionFieldsAdd",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-354",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.pardot_forms.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-355",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.pardot_sf_connector_setup_user_sync_considerations.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-356",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.pardot_default_user_roles.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-357",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.pardot_users_copy_default_role.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-358",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.pardot_sf_connector_setup_user_sync_assign_users.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-359",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.pardot_sf_setup_assistant.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-360",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.pardot_sf_connector_setup_user_sync_update.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-361",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.pardot_forms_versus_form_handlers.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-362",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.pardot_create_form.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-363",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=pardot_landing_pages_create_layout.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-364",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.pardot_lps_publish.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-365",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.pardot_lps_builder_setup.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-366",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.pardot_create_form_handler.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-367",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=000383081&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-368",
+    "platform": "Personalization",
+    "url": "https://developer.salesforce.com/docs/marketing/personalization/guide/web-integration.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-369",
+    "platform": "Intelligence",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.dato_data_streams.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-370",
+    "platform": "Intelligence",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.dato_data.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-371",
+    "platform": "Intelligence",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_mi_dashboard_touch_attribution.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-372",
+    "platform": "Marketing Cloud Next",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-growth/guide/mc-direct-send-responses-errors.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-373",
+    "platform": "Data 360",
+    "url": "https://developer.salesforce.com/docs/data/data-cloud-int/references/webhook-data-action-targets",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-374",
+    "platform": "Data 360",
+    "url": "https://developer.salesforce.com/docs/data/data-cloud-int/references/webhook-data-action-targets/c360a-api-payload-signature.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-375",
+    "platform": "Data 360",
+    "url": "https://developer.salesforce.com/docs/data/data-cloud-int/references/webhook-data-action-targets/c360a-api-validating-the-signature.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v23-doc-376",
+    "platform": "Agentforce",
+    "url": "https://developer.salesforce.com/docs/ai/agentforce/guide/testing-api-auth.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-377",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_jb_create_date_based_event.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-378",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=000393501&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-379",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=005315546&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-380",
+    "platform": "Data 360",
+    "url": "https://developer.salesforce.com/docs/data/data-cloud-int/references/data-cloud-ingestionapi-ref/c360-a-api-upload-job-data.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-381",
+    "platform": "Data 360",
+    "url": "https://developer.salesforce.com/docs/data/data-cloud-ref/guide/c360a-api-close-or-abort-a-job.htm",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-382",
+    "platform": "Data 360",
+    "url": "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-ingestion-api.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-383",
+    "platform": "Data 360",
+    "url": "https://developer.salesforce.com/docs/data/data-cloud-int/references/data-cloud-ingestionapi-ref/c360-a-api-salesforce-cdp-ingestion.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-384",
+    "platform": "Marketing Cloud Next",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/campaign-optimization-with-flows-in-marketing-cloud-next/discover-how-data-powers-marketing-cloud-next",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-385",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=005466644&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-386",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=platform.automate_flow_concepts_trigger_segment.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-387",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-char.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-388",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-389",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-format.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-390",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-replace-list.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-391",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-regex-match.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-392",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-to-hex.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-393",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-random.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-394",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-encryption/mc-ampscript-reference-encryption-sha256.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-395",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-encryption/mc-ampscript-reference-encryption-sha512.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-396",
+    "platform": "Engagement",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/marketing-cloud-security/get-to-know-marketing-cloud-security",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-397",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_overview_assign_a_role_to_a_business_unit.htm&language=en_US&release=246.9.0&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-398",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_es_business_units.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-399",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-domain.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-400",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-formatCurrency.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-401",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-date-time/mc-ampscript-reference-date-time-string-to-date.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-402",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-salesforce/mc-ampscript-reference-salesforce-long-sfid.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-403",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sites/mc-ampscript-reference-sites-query-parameter.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-404",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sites/mc-ampscript-reference-sites-redirect.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-405",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-lookup-rows-cs.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-406",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-lookup-ordered-rows-cs.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-407",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-de-row-count.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-408",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-execute-filter.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-409",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-execute-filter-ordered-rows.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-410",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-image-by-id.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-411",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-image-by-key.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-412",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-output.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-413",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-output-line.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-414",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-salesforce/mc-ampscript-reference-salesforce-retrieve-job-sources.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-415",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-social/mc-ampscript-reference-social-get-published-social-content.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-416",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_syntaxGuide",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-417",
+    "platform": "Account Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/pardot/guide/authentication.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-418",
+    "platform": "Account Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/pardot/guide/version5overview",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-419",
+    "platform": "Account Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/pardot/guide/error-codes.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-420",
+    "platform": "Account Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/pardot/guide/getting-started.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-421",
+    "platform": "Account Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/pardot/guide/prospect-v5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-422",
+    "platform": "Account Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/pardot/guide/list-membership-v5.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-423",
+    "platform": "Account Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/pardot/guide/transitioning-v5.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-424",
+    "platform": "Account Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/pardot/guide/import-v5.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-425",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.pardot_admin_tracker_domain_parent.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-426",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.pardot_admin_first_party_cookie_add_tracker_domain.htm&language=en_US&release=244.5.0&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-427",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.pardot_admin_tracker_domain_ssl_parent.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-428",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=000313465&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-429",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.pardot_leadqual_scoring_categories.htm&language=en_US",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-430",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=pardot_leadqual_scoring_categories_considerations.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-431",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.pardot_leadqual_scoring_categories_add.htm&language=en_US&release=244.8.0&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-432",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.pardot_completion_action_definitions.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-433",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=pardot_send_list_email.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-434",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.pardot_eilex_using_templates.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-435",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.pardot_eilex_resend_email_content.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-436",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.pardot_email_marketing_parent.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-437",
+    "platform": "Data 360",
+    "url": "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-data-cloud-integrations.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-438",
+    "platform": "Data 360",
+    "url": "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-snowflake-connector.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-439",
+    "platform": "Data 360",
+    "url": "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-databricks-connector.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-440",
+    "platform": "Data 360",
+    "url": "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-bigquery-connector.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-441",
+    "platform": "Agentforce",
+    "url": "https://help.salesforce.com/s/articleView?id=ai.generative_ai_session_trace_setup.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-442",
+    "platform": "Agentforce",
+    "url": "https://help.salesforce.com/s/articleView?id=ai.generative_ai_session_trace_about.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-443",
+    "platform": "Agentforce",
+    "url": "https://help.salesforce.com/s/articleView?id=ai.generative_ai_session_trace_use.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-444",
+    "platform": "Agentforce",
+    "url": "https://help.salesforce.com/s/articleView?id=005237036&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-445",
+    "platform": "Agentforce",
+    "url": "https://help.salesforce.com/s/articleView?id=ai.agentforce_understand_observability_kpis_and_tools.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-446",
+    "platform": "Agentforce",
+    "url": "https://help.salesforce.com/s/articleView?id=ai.agent_deploy_emp.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-447",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_queryDefinitionUpdate.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-448",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_queryDefinitionRemove.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v24-doc-449",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/querydefinition.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-450",
+    "platform": "Engagement",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/marketing-cloud-contact-management/understand-contacts-and-contact-model-relationships",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-451",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_overview_marketing_cloud_roles.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-452",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_cab_data_extensions_manage.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-453",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=000394697&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-454",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=Marketing-Cloud-Best-Practices-for-Optimizing-Query-Activity-Performance&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-455",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=000382101&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-456",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=005228040&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-457",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_as_data_view_businessunitunsubscribes.htm&language=sv&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-458",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=000322262&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-459",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_es_sender_authentication_package.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-460",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_ceb_create_content_blocks.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-461",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_jb_choose_a_contact_entry_mode.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-462",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_jb_schedule_a_data_extension_entry_source.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-463",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_jb_configure_the_data_extension_entry_source.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-464",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_jb_select_data_extension_for_entry.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-465",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mc_jb_split_join_activities.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-466",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_as_automation_studio_activities_reference.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-467",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_overview_limits_data_retention.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-468",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mc_as_data_view_sent.htm&language=en_US&type=0",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-469",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mc_as_data_view_open.htm&language=en_US",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-470",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_WSProxy_basic_retrieve",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-471",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_WSProxy_advanced_retrieve.html?search_text=getNextBatch.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-472",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/installed-package-types",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-473",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/api-integration.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-474",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/how-to-fire-an-event",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-475",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_jb_activate_einstein_sto.htm&language=en_US",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-476",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=005036406&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-477",
+    "platform": "Agentforce",
+    "url": "https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-flow.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-478",
+    "platform": "Agentforce",
+    "url": "https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-ref-utils.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-479",
+    "platform": "Agentforce",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/introduction-to-agentforce/get-to-know-agentforce-functionality",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-480",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_category.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-481",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_reconciliation_rules.htm&language=en_US",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-482",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_identity_resolution_match_type_compare.htm&language=en_US",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-483",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-math/mc-ampscript-reference-math-add.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-484",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-math/mc-ampscript-reference-math-subtract.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-485",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=000392804&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-486",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mc_jb_goals.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-487",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_jb_define_exit_criteria.htm&language=en_US&release=246.5.0&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-488",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_jb_define_exit_criteria.htm&language=en_us&release=246.5.0&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-489",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_as_using_the_file_transfer_activity.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-490",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=005232935&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-491",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mc_as_define_a_triggered_automation.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-492",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_as_automation_studio.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-493",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=000386631&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-494",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-495",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-lookup-ordered-rows.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-496",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-upsert-de.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-497",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-upsert-data.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-498",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_jb_wait_until_api_event.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-499",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_jb_wait_activity.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-500",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_jb_wait_until_a_specific_date.htm&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-501",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_cab_contact_deletion.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-502",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_data_actions_CDP.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-503",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_billing_considerations_for_data_actions.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-504",
+    "platform": "Marketing Cloud Next",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/lead-generation-with-marketing-cloud-next-forms-and-landing-pages/create-a-campaign-and-form",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-505",
+    "platform": "Marketing Cloud Next",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/lead-generation-with-marketing-cloud-next-forms-and-landing-pages/explore-lead-generation-methods",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-506",
+    "platform": "Marketing Cloud Next",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/lead-generation-with-marketing-cloud-next-forms-and-landing-pages/publish-and-test-your-landing-page",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-507",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_match_rules.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-508",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=data.d360_a_identity_resolution_recommended_match_rules.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-509",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.c360_a_identity_resolution_ruleset.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-510",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_identity_resolution_processing_frequency.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-511",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-insert-de.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-512",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-insert-data.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-513",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-update-data.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-514",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-update-de.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-515",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-delete-data.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-516",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-delete-de.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-517",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-http/mc-ampscript-reference-http-get.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-518",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-salesforce/mc-ampscript-reference-salesforce-retrieve-objects.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-519",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_as_data_view_journey_activity.htm&language=en_US&release=242.15.0&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-520",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/unsubscribing_and_logging_an_unsubevent_with_a_logunsubevent_execute_call",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-521",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/unsubevent.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-522",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_es_create_sender_profile.htm&language=en_US&release=244.11.0&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-523",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mc_es_create_send_classification.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-524",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_es_reply_mail_management.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-525",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_es_create_sender_profile_for_use_with_reply_mail_management.htm&language=en_US",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-526",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_es_enterprise_reply_mail_management.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-527",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_es_delivery_profiles.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-528",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=000381068&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-529",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=000396049&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-530",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_jb_journey_types.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-531",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=000382915&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-532",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mc_jb_salesforce_campaign_event.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-533",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_es_import_activity.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-534",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=000382393&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-535",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_as_verification_activity.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-536",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_as_verification_activity_example.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-537",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=000389739&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-538",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_moc_managing_keywords_on_short_and_long_codes_in_your_mobileconnect_accounts.htm&language=nl_NL&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-539",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_overview_mobileconnect_account_administration.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-540",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=000389803&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-541",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sms/mc-ampscript-reference-sms-create-sms-conversation.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-542",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mc_moc_administering_your_mobileconnect_account.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-543",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_moc_create_a_new_keyword.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-544",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_moc_stop_keywords.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-545",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_moc_create_a_custom_stop_keyword.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-546",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/mobile-messaging-sdks/guide/register-contacts-with-marketing-cloud.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-547",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_validate_implementation_test_registrations.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-548",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_utilitiesStringify",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-549",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_platformContentSyndicationScriptUtilHttpRequest",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-550",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ens-get-started",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-551",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ens-activities.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-552",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ens",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-553",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ens-notification-signing.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-554",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_utilitiesGetQueryStringParameters.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-555",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-treat-as-content.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-556",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-block-by-key.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-557",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-block-by-id.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-558",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-build-rowset-from-json.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-559",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/guide/mc-ampscript-guide-data-structures.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-560",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-iif.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-561",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-is-email-address.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-562",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_as_data_view_businessunitunsubscribes.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-563",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_as_data_view_complaint.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-564",
+    "platform": "Data 360",
+    "url": "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-ingestion-data-stream.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-565",
+    "platform": "Data 360",
+    "url": "https://developer.salesforce.com/docs/data/data-cloud-int/references/data-cloud-ingestionapi-ref/c360-a-api-insert-records.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-566",
+    "platform": "Data 360",
+    "url": "https://developer.salesforce.com/docs/data/data-cloud-int/references/data-cloud-ingestionapi-ref/c360-a-api-streaming-insert-example.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-567",
+    "platform": "Data 360",
+    "url": "https://developer.salesforce.com/docs/data/data-cloud-int/references/data-cloud-ingestionapi-ref/c360-a-real-time-ingestion-api.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-568",
+    "platform": "Data 360",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/batch-data-transforms-in-data-cloud-quick-look/get-started-with-batch-data-transforms-in-data-360",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-569",
+    "platform": "Data 360",
+    "url": "https://trailhead.salesforce.com/content/learn/projects/explore-data-cloud-core-functionality/create-an-insight",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-570",
+    "platform": "Data 360",
+    "url": "https://trailhead.salesforce.com/content/learn/projects/explore-data-cloud-core-functionality/build-a-segment-and-report",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-571",
+    "platform": "Marketing Cloud Next",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/campaign-optimization-with-flows-in-marketing-cloud-next/create-branching-with-decision-elements",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-572",
+    "platform": "Agentforce",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/custom-service-agents-with-prompt-builder-and-agentforce/craft-an-effective-prompt-template",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-573",
+    "platform": "Agentforce",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/prompt-builder-basics/get-to-know-prompt-builder",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-574",
+    "platform": "Agentforce",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/data-cloud-powered-agentforce/enable-trusted-agents-with-data-cloud",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-575",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/personalization/guide/content-zones.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-576",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/personalization/guide/sitemapping-getting-started.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-577",
+    "platform": "Engagement",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/interaction-studio-basics/prepare-for-implementation",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-578",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.dato_data_mapping_view.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-579",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.dato_data_model.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-580",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_dat_create_a_pivot_table_report.htm&language=en_US&release=234.15.0&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-581",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_jb_whatsapp_get_started.htm&language=en_US&release=244.16.0&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-582",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_jb_whatsapp_import_contacts.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-583",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_jb_whatsapp_personalize_template_messages.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-584",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_jb_whatsapp_messages_and_use_cases.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-585",
+    "platform": "Integrations",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.um_configure_mce.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-586",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/troubleshoot-custom-activities.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-587",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/custom-activity-config",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-588",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/using-postmonger",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-589",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/how-data-binding-works",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-590",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/encode-custom-activities-using-jwt.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-591",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/encode-custom-activities-using-jwt-app-signature.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-592",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_overview_create_package_solution.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-593",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_overview_pm_supported_objects.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-594",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_overview_package_manager_supported_actions.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-595",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_overview_manage_packages_across_environments.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-596",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-encryption/mc-ampscript-reference-encryption-encrypt-symmetric.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-597",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-encryption",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-598",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-encryption/mc-ampscript-reference-encryption-decrypt-symmetric.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-599",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=005389130&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-600",
+    "platform": "Integrations",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/marketing-cloud-connect/get-started-with-mc-connect",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-601",
+    "platform": "Integrations",
+    "url": "https://trailhead.salesforce.com/content/learn/modules/marketing-cloud-contact-management/explore-synchronized-data-sources",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-602",
+    "platform": "Integrations",
+    "url": "https://help.salesforce.com/s/articleView?id=000389312&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-603",
+    "platform": "Integrations",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_co_subscriber_key.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-604",
+    "platform": "Integrations",
+    "url": "https://help.salesforce.com/s/articleView?id=mc_jb_salesforce_data_event.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-605",
+    "platform": "Integrations",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_jb_update_object_activity.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-606",
+    "platform": "Integrations",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_co_tracking_and_unsubscribes_faqs.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-607",
+    "platform": "Integrations",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_co_faqs_for_multi_org.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-608",
+    "platform": "Integrations",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-salesforce/mc-ampscript-reference-salesforce-create-object.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-609",
+    "platform": "Integrations",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-salesforce/mc-ampscript-reference-salesforce-update-single-object.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-610",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=000318538&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-611",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=004269074&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-612",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=000240075&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-613",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=000396170&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-614",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_es_rmm_perform_initial_configuration.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-615",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_es_perform_initial_configuration.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-616",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_as_data_view_bounce.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-617",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/ssjs_error_handling",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-618",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-http/mc-ampscript-reference-http-url-encode.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-619",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-is-phone-number.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-620",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-claim-row.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-621",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-claim-row-value.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-622",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-block-by-name.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-623",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-begin-impression-region.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-624",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-end-impression-region.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-625",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-api/mc-ampscript-reference-api-create-object.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-626",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-api/mc-ampscript-reference-api-set-object-property.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-627",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-api/mc-ampscript-reference-api-add-object-array.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-628",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-api/mc-ampscript-reference-api-invoke-retrieve.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-629",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-api/mc-ampscript-reference-api-invoke-create.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-630",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-api/mc-ampscript-reference-api-invoke-update.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-631",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-api/mc-ampscript-reference-api-invoke-delete.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-632",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-api/mc-ampscript-reference-api-invoke-execute.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-633",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-api/mc-ampscript-reference-api-invoke-perform.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-634",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-http/mc-ampscript-reference-http-post.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-635",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-http/mc-ampscript-reference-http-post2.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-636",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-encryption/mc-ampscript-reference-encryption-get-jwt.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-637",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-encryption/mc-ampscript-reference-encryption-get-jwt-by-key-name.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-638",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-encryption/mc-ampscript-reference-encryption-md5.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-639",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-encryption/mc-ampscript-reference-encryption-sha1.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-640",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-build-rowset-from-xml.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-641",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-transform-xml.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-642",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-treat-as-content-area.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-643",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-build-option-list.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-644",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-barcode-url.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-645",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-attach-file.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-646",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-http/mc-ampscript-reference-http-request-header.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-647",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sites/mc-ampscript-reference-sites-is-null-default.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-648",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-http/mc-ampscript-reference-http-wrap-long-url.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-649",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-contacts/mc-ampscript-reference-contacts-upsert-contact.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-650",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sms/mc-ampscript-reference-sms-msg.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-651",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sms/mc-ampscript-reference-sms-noun.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-652",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sms/mc-ampscript-reference-sms-nouns.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-653",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sms/mc-ampscript-reference-sms-verb.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-654",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sms/mc-ampscript-reference-sms-mms-content-url.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-655",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sms/mc-ampscript-reference-sms-set-sms-conversation-next-keyword.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-656",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sms/mc-ampscript-reference-sms-end-sms-conversation.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-657",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sites/mc-ampscript-reference-sites-authenticated-employee-id.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-658",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sites/mc-ampscript-reference-sites-authenticated-employee-notification-address.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-659",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sites/mc-ampscript-reference-sites-authenticated-employee-username.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-660",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sites/mc-ampscript-reference-sites-authenticated-enterprise-id.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-661",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sites/mc-ampscript-reference-sites-authenticated-member-id.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-662",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sites/mc-ampscript-reference-sites-authenticated-member-name.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-663",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-area-by-name.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-664",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-get-portfolio-item.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-665",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-image.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-666",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-http/mc-ampscript-reference-http-is-chtml-browser.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-667",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sites/mc-ampscript-reference-sites-live-content-microsite-url.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-668",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sites/mc-ampscript-reference-sites-microsite-url.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-669",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-social/mc-ampscript-reference-social-get-social-publish-url.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-670",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-social/mc-ampscript-reference-social-get-social-publish-url-by-name.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-671",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-wat.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-672",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-mscrm/mc-ampscript-reference-microsoft-dynamics-crm-describe-entities.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-673",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-mscrm/mc-ampscript-reference-microsoft-dynamics-crm-describe-entity-attributes.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-674",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-mscrm/mc-ampscript-reference-microsoft-dynamics-crm-retrieve-records.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-675",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-mscrm/mc-ampscript-reference-microsoft-dynamics-crm-retrieve-records-fetch-xml.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-676",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-mscrm/mc-ampscript-reference-microsoft-dynamics-crm-create-record.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-677",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-mscrm/mc-ampscript-reference-microsoft-dynamics-crm-update-records.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-678",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-mscrm/mc-ampscript-reference-microsoft-dynamics-crm-upsert-record.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-679",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-mscrm/mc-ampscript-reference-microsoft-dynamics-crm-add-list-member.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-680",
+    "platform": "Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-mscrm/mc-ampscript-reference-microsoft-dynamics-crm-set-state-record.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-681",
+    "platform": "Data 360",
+    "url": "https://help.salesforce.com/s/articleView?id=005239556&language=no&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-682",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=pardot_sync_behavior_works.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-683",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=000384147&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-684",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=000316263&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-685",
+    "platform": "Account Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=000381489&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-686",
+    "platform": "Account Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/pardot/guide/external-activity",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-687",
+    "platform": "Account Engagement",
+    "url": "https://developer.salesforce.com/docs/marketing/pardot/guide/external-activities-v5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-688",
+    "platform": "Agentforce",
+    "url": "https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-reference.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-689",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mktg_admin_setup_whatsapp.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-690",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mktg_content_whatsapp_create.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-691",
+    "platform": "Marketing Cloud Next",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mktg_content_messages.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-692",
+    "platform": "Personalization",
+    "url": "https://developer.salesforce.com/docs/marketing/personalization/guide/catalog.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "v25-doc-693",
+    "platform": "Personalization",
+    "url": "https://developer.salesforce.com/docs/marketing/personalization/guide/recommendations.html",
+    "mode": "documentation"
+  },
+  {
+    "id": "project-review-694",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mktg.mc_jb_journey_settings.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "project-review-695",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=000782253&language=en_US&type=1",
+    "mode": "documentation"
+  },
+  {
+    "id": "project-review-696",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=mc_jb_use_decision_splits.htm&language=en_US&type=5",
+    "mode": "documentation"
+  },
+  {
+    "id": "project-review-697",
+    "platform": "Engagement",
+    "url": "https://help.salesforce.com/s/articleView?id=sf.mc_as_use_an_import_activity.htm&language=en_US&type=5",
+    "mode": "documentation"
+  }
+]
