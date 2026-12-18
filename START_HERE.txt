@@ -1,0 +1,16 @@
+SALESFORCE KNOWLEDGE HUB — VERSION 26 VIDEO LEARNING AND DESIGN UPDATE
+Cumulative update for the existing website. No intermediate ZIP needed.
+
+1. Extract this ZIP (do not upload the ZIP itself).
+2. Open https://github.com/rohit29-bhatt/salesforce-knowledge-hub and the publishing branch.
+3. Upload app.js and style.css into assets, and library.json and sources.json into data.
+4. Upload both Python scripts into scripts and all test files into tests. Commit matching files; a partially uploaded set can temporarily fail deployment.
+5. Optionally upload PROGRESS.md at repository root.
+6. Check GitHub Actions deployment, refresh the site, then visit https://rohit29-bhatt.github.io/salesforce-knowledge-hub/#videos.
+7. Select any lesson and open Watch and learn, or filter the video library. Use the direct YouTube link if a provider blocks embedded playback.
+
+Preserve index.html, README.md, data/updates.json, existing .github workflows, .nojekyll and other unrelated files. Merge independent source registry customizations. The same origin retains locally saved lesson progress; the new watched state is separate and manual.
+
+Expected: 112 curated video links (47 Salesforce-channel, 65 independent), 463 topic-specific YouTube searches and related recommendations (68 with narrower topic/function-focused suggestions), 463 lessons, 161 projects, 49 handbooks, 1,752 practice prompts, 306 MCQs, 46 labs, 41 paths, 697 monitored official references. Videos are supplements, not replacements for theory. Metadata checked from public search, not full video content or playback; older UI/feature behavior may differ. Publisher-defined embedding may fail. Video search results update dynamically; new curated recommendations require editorial updates. Embedded YouTube players load on click and external thumbnails load from YouTube. No paid API or separate server is needed.
+
+73 Python tests, schema validation, JS syntax, lesson/project renders, video filters and click/watch-state tests passed. Browser launch unavailable; actual display and playback not verified. Existing documentation monitor remains unchanged. 332 pending targeted factual reviews remain.
